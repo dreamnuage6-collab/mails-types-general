@@ -10,32 +10,32 @@
 html { color-scheme: light; }
 body { margin: 0; }
 
-/* DA bleue bord de mer : bandeau ciel + vagues, fiches arrondies, accents sable. */
+/* DA rose : bandeau ciel + vagues, fiches arrondies, accents sable. */
 :root {
-  --bg: #EEF6FC;
+  --bg: #FDF2F6;
   --surface: #FFFFFF;
-  --fg: #0F2A44;
-  --muted: #557089;
-  --line: #D4E4F1;
-  --accent: #1667B7;
+  --fg: #3A1626;
+  --muted: #7D5566;
+  --line: #F3D3E0;
+  --accent: #C23C72;
   --accent-ink: #FFFFFF;
-  --accent-soft: #DCEBFA;
+  --accent-soft: #FCE0EB;
   --sand: #F6E7C8;
   --sun: #FFC94D;
   --ok: #17885A;
-  --sky1: #0B4F96;
-  --sky2: #1E86D6;
-  --sky3: #63B9EE;
-  --shadow: 0 1px 2px rgba(15,42,68,.06), 0 6px 18px rgba(22,103,183,.08);
+  --sky1: #C94C7E;
+  --sky2: #E57FA5;
+  --sky3: #F4A6BF;
+  --shadow: 0 1px 2px rgba(58,22,38,.06), 0 6px 18px rgba(194,60,114,.09);
   --font-display: 'Baloo 2', 'Bricolage Grotesque', system-ui, sans-serif;
   --font-body: 'Instrument Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0A1828; --surface: #10243A; --fg: #E5F0FA; --muted: #92AECB;
-    --line: #1F3A57; --accent: #5AAEF0; --accent-ink: #04182B; --accent-soft: #163A5C;
-    --sand: #3A3324; --ok: #5BCB92; --sky1: #062B52; --sky2: #0C4F8F; --sky3: #1E78C2;
+    --bg: #1E0F16; --surface: #2B1520; --fg: #FBE8F0; --muted: #CFA3B6;
+    --line: #4A2536; --accent: #F4A6BF; --accent-ink: #3A1626; --accent-soft: #4A2133;
+    --sand: #3A3324; --ok: #5BCB92; --sky1: #4A1830; --sky2: #8A3358; --sky3: #B65581;
     --shadow: 0 1px 2px rgba(0,0,0,.3), 0 6px 18px rgba(0,0,0,.25);
     color-scheme: dark;
   }
@@ -148,9 +148,9 @@ button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid 
   display: flex; flex-direction: column;
   border-top: 4px solid var(--accent);
 }
-.card[data-cat="info"] { border-top-color: #1E86D6; }
-.card[data-cat="resa"] { border-top-color: #1667B7; }
-.card[data-cat="empl"] { border-top-color: #2FA7A0; }
+.card[data-cat="info"] { border-top-color: #F4A6BF; }
+.card[data-cat="resa"] { border-top-color: #C23C72; }
+.card[data-cat="empl"] { border-top-color: #9B5FC0; }
 .card[data-cat="sejour"] { border-top-color: #F2A93B; }
 .card-head { display: flex; align-items: center; gap: 12px; padding: 14px 16px; }
 .num {
@@ -208,7 +208,7 @@ footer.foot { text-align: center; color: var(--muted); font-size: 13px; padding-
 <header class="hero">
   <div class="sun" aria-hidden="true"></div>
   <svg class="deco" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
-    <g fill="#0E3F73" opacity=".55">
+    <g fill="#8E2C55" opacity=".5">
       <path d="M1040 60 l22 -44 l22 44 z"/><path d="M1068 60 l16 -32 l16 32 z"/>
       <path d="M150 62 l14 -30 l14 30 z"/><path d="M172 62 l10 -22 l10 22 z"/>
       <path d="M1210 62 l26 -30 l26 30 z M1236 32 l0 30" />
