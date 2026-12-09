@@ -130,5 +130,104 @@
    "fr": "Les musiques de notre mini disco",
    "en": "Our mini disco playlist"
   }
+ },
+ {
+  "id": "13",
+  "cat": "sejour",
+  "title": "Arrivée tardive",
+  "fr": "Bonjour,\n\nNotre réception est ouverte de **8 h à 20 h**. Si vous arrivez durant ces horaires, vous pourrez effectuer votre arrivée directement auprès de notre équipe.\n\nEn cas d’arrivée après 20 h, notre agent de sécurité assurera votre accueil. Vous devrez lui présenter une pièce d’identité, puis vous rendre à la réception le lendemain matin afin de finaliser les formalités d’arrivée.\n\nNous vous informons que l’accès des véhicules au camping est interdit **après 23 h**. Si vous arrivez après cet horaire, vous pourrez stationner sur le parking sécurisé situé à proximité de la réception, conformément aux indications de notre agent de sécurité.\n\nNous restons à votre disposition pour toute information complémentaire.\n\nCordialement,",
+  "en": "Hello,\n\nOur reception is open from **8:00 a.m. to 8:00 p.m.** If you arrive during these hours, you can check in directly with our reception team.\n\nIf you arrive after 8:00 p.m., our security guard will assist you upon arrival. You will need to present a form of identification and then visit reception the following morning to complete the check-in formalities.\n\nPlease note that vehicle access to the campsite is prohibited **after 11:00 p.m.** If you arrive after this time, you will be able to park in the secure car park located near reception, following the instructions provided by our security guard.\n\nShould you require any further information, please do not hesitate to contact us.\n\nKind regards,",
+  "subject": {
+   "fr": "Votre arrivée – horaires de la réception",
+   "en": "Your arrival – reception opening hours"
+  }
+ },
+ {
+  "id": "14",
+  "cat": "sejour",
+  "title": "Visiteurs piscine",
+  "fr": "Bonjour,\n\nNous vous remercions pour votre message.\n\nVos proches ont le plaisir de pouvoir profiter de notre piscine, à condition de rejoindre une personne séjournant dans notre établissement.\n\n**Basse saison**\n• Tarif : 12 € par personne de plus de 3 ans (gratuit pour les enfants de 3 ans et moins).\n\n**Haute saison**\n• Tarif : 12 € par personne de plus de 3 ans (gratuit pour les enfants de 3 ans et moins).\n• Nombre de visiteurs limité :\n   – hébergement locatif : dans la limite de la capacité maximale du logement ;\n   – emplacement : 6 personnes au maximum, visiteurs compris.\n\nNous serons ravis de vous accueillir, vous et vos proches !\n\nCordialement,",
+  "en": "Hello,\n\nThank you for your message.\n\nYour friends and family are welcome to enjoy our swimming pool, provided they are accompanied by someone staying at our campsite.\n\n**Low season**\n• Rate: €12 per person aged over 3 (free for children aged 3 and under).\n\n**High season**\n• Rate: €12 per person aged over 3 (free for children aged 3 and under).\n• Limited number of visitors:\n   – rental accommodation: subject to the maximum capacity of the accommodation;\n   – pitches: a maximum of 6 people, including visitors.\n\nWe would be delighted to welcome you and your friends and family!\n\nKind regards,",
+  "subject": {
+   "fr": "Accès de vos proches à la piscine",
+   "en": "Pool access for your visitors"
+  }
+ },
+ {
+  "id": "15",
+  "cat": "empl",
+  "title": "Proche animation",
+  "fr": "Bonjour Madame, Monsieur,\n\nNous souhaitons vous informer que nos derniers hébergements disponibles se situent à proximité de la scène d’animation.\n\nEn haute saison, les animations en soirée se terminent aux alentours de minuit. De ce fait, cette zone peut être soumise à de l’animation et aux nuisances sonores qui peuvent en découler jusqu’à cette heure.\n\nN’hésitez pas à nous faire savoir si vous souhaitez revenir sur votre demande de réservation à la suite de ces informations.\n\nNous restons à votre disposition pour toute information complémentaire.\n\nCordialement,",
+  "en": "Dear Sir or Madam,\n\nWe would like to inform you that our last remaining available accommodation units are located near the entertainment stage.\n\nDuring the high season, evening entertainment usually ends around midnight. As a result, this area may be subject to noise from the entertainment activities until that time.\n\nShould you wish to reconsider your booking request in light of this information, please let us know.\n\nShould you require any further information, please do not hesitate to contact us.\n\nKind regards,",
+  "subject": {
+   "fr": "Votre demande de réservation – emplacement proche de l’animation",
+   "en": "Your booking request – location near the entertainment area"
+  }
+ },
+ {
+  "id": "16",
+  "cat": "empl",
+  "title": "Proche chemin des Embruns",
+  "fr": "Bonjour Madame, Monsieur,\n\nNous souhaitons vous informer que nos derniers hébergements disponibles se situent à proximité du chemin des Embruns.\n\nIl s’agit d’une route d’accès empruntée par les véhicules, dont la dernière portion est réservée aux piétons pour rejoindre la plage. De ce fait, cette zone peut être soumise à du passage et aux nuisances sonores qui peuvent en découler.\n\nN’hésitez pas à nous faire savoir si vous souhaitez revenir sur votre demande de réservation à la suite de ces informations.\n\nNous restons à votre disposition pour toute information complémentaire.\n\nCordialement,",
+  "en": "Dear Sir or Madam,\n\nWe would like to inform you that our last remaining available accommodation units are located near Chemin des Embruns.\n\nThis is an access road used by vehicles, with the final section reserved for pedestrians accessing the beach. As a result, this area may experience some traffic and associated noise.\n\nShould you wish to reconsider your booking request in light of this information, please let us know.\n\nShould you require any further information, please do not hesitate to contact us.\n\nKind regards,",
+  "subject": {
+   "fr": "Votre demande de réservation – emplacement proche du chemin des Embruns",
+   "en": "Your booking request – location near Chemin des Embruns"
+  }
+ },
+ {
+  "id": "17",
+  "cat": "empl",
+  "title": "Proche mini-club",
+  "fr": "Bonjour Madame, Monsieur,\n\nNous souhaitons vous informer que nos derniers hébergements disponibles se situent à proximité du mini-club.\n\nCelui-ci étant ouvert de 10 h à 12 h, puis de 15 h à 17 h, cette zone peut être soumise à de l’animation et aux nuisances sonores qui peuvent en découler durant les horaires d’ouverture.\n\nN’hésitez pas à nous faire savoir si vous souhaitez revenir sur votre demande de réservation à la suite de ces informations.\n\nNous restons à votre disposition pour toute information complémentaire.\n\nCordialement,",
+  "en": "Dear Sir or Madam,\n\nWe would like to inform you that our last remaining available accommodation units are located near the kids’ club.\n\nThe kids’ club is open from 10:00 a.m. to 12:00 p.m. and from 3:00 p.m. to 5:00 p.m. As a result, this area may be subject to activity and associated noise during opening hours.\n\nShould you wish to reconsider your booking request in light of this information, please let us know.\n\nShould you require any further information, please do not hesitate to contact us.\n\nKind regards,",
+  "subject": {
+   "fr": "Votre demande de réservation – emplacement proche du mini-club",
+   "en": "Your booking request – location near the kids’ club"
+  }
+ },
+ {
+  "id": "18",
+  "cat": "empl",
+  "title": "Proche piscine",
+  "fr": "Bonjour Madame, Monsieur,\n\nNous souhaitons vous informer que nos derniers hébergements disponibles se situent à proximité de l’espace aquatique.\n\nLa piscine étant ouverte de 10 h à 20 h, cette zone peut être soumise à de l’animation et aux nuisances sonores qui peuvent en découler durant les heures d’ouverture.\n\nN’hésitez pas à nous faire savoir si vous souhaitez revenir sur votre demande de réservation à la suite de ces informations.\n\nNous restons à votre disposition pour toute information complémentaire.\n\nCordialement,",
+  "en": "Dear Sir or Madam,\n\nWe would like to inform you that our last remaining available accommodation units are located near the swimming pool area.\n\nAs the swimming pool is open from 10:00 a.m. to 8:00 p.m., this area may be subject to activity and associated noise during opening hours.\n\nShould you wish to reconsider your booking request in light of this information, please let us know.\n\nShould you require any further information, please do not hesitate to contact us.\n\nKind regards,",
+  "subject": {
+   "fr": "Votre demande de réservation – emplacement proche de l’espace aquatique",
+   "en": "Your booking request – location near the pool area"
+  }
+ },
+ {
+  "id": "19",
+  "cat": "resa",
+  "title": "Contre-proposition",
+  "fr": "Madame, Monsieur,\n\nNous vous remercions pour votre demande de réservation.\n\nAprès vérification de notre planning et pour des raisons d’organisation, nous ne pouvons accepter votre réservation à ces dates ou pour ce type d’hébergement.\nÀ ce jour, nous pouvons vous proposer **……………**\n\nVous disposez de **24 heures** pour accepter cette proposition et procéder de nouveau au paiement. Votre première réservation n’ayant pas été validée, vous ne serez pas débité. Passé ce délai, cette proposition ne sera plus valable.\n\nNous vous remercions de votre compréhension et restons à votre disposition.\n\nBien cordialement,",
+  "en": "Dear Sir or Madam,\n\nThank you for your booking request.\n\nAfter checking our schedule and for organisational reasons, we are unable to accept your booking on these dates or for this type of accommodation.\nWe are currently able to offer you **……………**\n\nYou have **24 hours** to accept this offer and make a new payment. As your first booking has not been validated, you will not be debited. After this deadline, this offer will no longer be valid.\n\nWe thank you for your understanding and remain at your disposal.\n\nBest regards,",
+  "subject": {
+   "fr": "Votre demande de réservation – notre proposition",
+   "en": "Your booking request – our alternative offer"
+  }
+ },
+ {
+  "id": "20",
+  "cat": "resa",
+  "title": "Réservation à faire sur le site internet",
+  "fr": "Bonjour Madame, Monsieur,\n\nNous vous remercions pour votre demande.\n\nMalheureusement, nous ne pouvons pas accepter de réservations par e-mail, celles-ci étant contractuelles.\nNous vous invitons donc à effectuer votre réservation directement sur notre site internet : www.lesmediterranees.com.\n\nNous restons à votre disposition pour toute information complémentaire.\n\nCordialement,",
+  "en": "Dear Sir or Madam,\n\nThank you for your enquiry.\n\nUnfortunately, we are unable to accept bookings by email, as a booking contract must be completed.\nWe therefore invite you to make your reservation directly on our website: www.lesmediterranees.com.\n\nPlease feel free to contact us if you have any questions.\n\nKind regards,",
+  "subject": {
+   "fr": "Votre demande de réservation",
+   "en": "Your booking request"
+  }
+ },
+ {
+  "id": "21",
+  "cat": "resa",
+  "title": "Refus préréservation (lien ULTRA VIP d’un autre client)",
+  "fr": "Madame, Monsieur,\n\nNous avons bien reçu votre demande de réservation effectuée via le lien ULTRA VIP partagé par un membre de votre famille.\n\nCependant, après vérification, nous avons constaté que vous ne figurez pas dans notre base de données des préréservations. Ce lien est strictement réservé aux clients ULTRA VIP, bénéficiant de plus de 10 ans de fidélité à notre camping. Il ne peut donc pas être partagé ni utilisé par des personnes ne disposant pas officiellement de ce statut.\nNous traitons actuellement les préréservations exclusivement pour cette catégorie de clients.\n\nPar conséquent, nous regrettons de vous informer que votre demande de réservation ne pourra pas être validée cette année. **Le remboursement intégral de votre paiement sera effectué prochainement.**\n\nVous pourrez effectuer une nouvelle réservation à partir du **30 octobre à 14 h**, date d’ouverture officielle des réservations sur notre site internet : https://www.lesmediterranees.com/\n\nNous vous remercions pour votre compréhension.\n\nCordialement,",
+  "en": "Dear Sir or Madam,\n\nWe have received your reservation request submitted via the ULTRA VIP link shared by a member of your family.\n\nHowever, after checking our records, we found that you are not listed in our pre-booking database. This link is strictly reserved for ULTRA VIP members, who have stayed at our campsite for more than 10 years. It cannot be shared with or used by guests who are not officially registered in this category.\nWe are currently processing pre-bookings exclusively for these clients.\n\nAs a result, we regret to inform you that we are unable to validate your reservation request this year. **A full refund will be processed shortly.**\n\nYou will be able to make a new reservation from **October 30th at 2:00 p.m.**, when bookings officially open on our website: https://www.lesmediterranees.com/\n\nThank you for your understanding.\n\nKind regards,",
+  "subject": {
+   "fr": "Votre demande de réservation via le lien ULTRA VIP",
+   "en": "Your booking request via the ULTRA VIP link"
+  }
  }
 ]
